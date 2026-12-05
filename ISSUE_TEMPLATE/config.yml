@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Documentation
+    url: https://veyrheim.dev/docs
+    about: Read the Veyrheim guides, architecture overview, and CLI reference.
+  - name: Security advisories
+    url: https://github.com/Veyrheim/veyrheim/security/advisories/new
+    about: Report security vulnerabilities privately instead of opening a public issue.

@@ -1,0 +1,27 @@
+name: Bug report
+description: Report a defect in Veyrheim crates, CLI, or documentation
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened
+      description: Describe the bug and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Provide a minimal Rust snippet, Cargo.toml features, or command sequence that reproduces the issue.
+      render: rust
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Crate version, Rust toolchain (`rustc --version`), and operating system.
+      placeholder: veyrheim 0.1.0, rustc 1.94.0, Linux x86_64
+    validations:
+      required: true
